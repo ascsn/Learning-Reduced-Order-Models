@@ -1,0 +1,34 @@
+{
+  "paper": {
+    "citation": "Pruitt, Escher, and Rahman, Phys. Rev. C 107, 014602 (2023)",
+    "doi": "https://doi.org/10.1103/PhysRevC.107.014602"
+  },
+  "published_parameter_source": {
+    "repository": "https://github.com/beykyle/jitr",
+    "dataset": "src/data/KDUQFederal",
+    "members": 416,
+    "sector": "neutron",
+    "columns": 37,
+    "note": "The two fixed neutron Fermi-energy coefficients are repeated in every row. Remaining entries are mapped directly from each public parameters.json file."
+  },
+  "exact_solver": {
+    "implementation": "paper-v1/lrom full-order Numerov solver",
+    "l_max": 36,
+    "mesh_points": 800,
+    "s_max": "14 pi",
+    "matching_s": "12 pi"
+  },
+  "support_audit": {
+    "sign_changing_coefficients": 21,
+    "coefficient_count": 37,
+    "published_members_inside_emulator_box_for_every_corpus_case": 0,
+    "published_member_case_pairs_inside_emulator_box_fraction": 0.0218,
+    "note": "The support audit was evaluated over the complete calibration-case corpus used by the November 2026 diagnostic."
+  },
+  "cached_cases": [
+    {"slug": "Fe54_13p92", "A": 54, "Z": 26, "energy_MeV": 13.920},
+    {"slug": "Ni60_13p941", "A": 60, "Z": 28, "energy_MeV": 13.941},
+    {"slug": "Sn120_13p923", "A": 120, "Z": 50, "energy_MeV": 13.923}
+  ],
+  "created": "2026-11-19"
+}

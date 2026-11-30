@@ -1,0 +1,29 @@
+{
+  "published_ensemble": "KDUQ Federal, 416 parameter vectors",
+  "forward_model": "full-order Numerov solver",
+  "old_result": "local 37-coefficient sign-locked, hard-emulator-box recalibration",
+  "wall_seconds": 24.044470499968156,
+  "cases": [
+    {
+      "case": "Fe54_13p92",
+      "published_median_log_95_width": 0.6623244773780752,
+      "previous_median_log_95_width": 0.05431148670747222,
+      "width_ratio_published_to_previous": 12.194924453926834,
+      "exact_solver_seconds": 21.848670899984427
+    },
+    {
+      "case": "Ni60_13p941",
+      "published_median_log_95_width": 0.5953857075028413,
+      "previous_median_log_95_width": 0.06165920329008921,
+      "width_ratio_published_to_previous": 9.65607201737134,
+      "exact_solver_seconds": 21.803688499960117
+    },
+    {
+      "case": "Sn120_13p923",
+      "published_median_log_95_width": 0.795155518464069,
+      "previous_median_log_95_width": 0.06550030868844106,
+      "width_ratio_published_to_previous": 12.139721695760363,
+      "exact_solver_seconds": 21.840598599985242
+    }
+  ]
+}

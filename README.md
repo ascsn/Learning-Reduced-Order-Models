@@ -1,4 +1,14 @@
-# Clean LROM Demonstration
+# Learning Reduced-Order Models
+
+**Work in progress.** The figures and calibration studies support an active
+manuscript. The prior, likelihood, and posterior exploration are still under
+review.
+
+- [Paper notebooks and draft figures](paper-v1/README.md)
+- [Runnable KD prior check and exploratory samplers](paper-v1/studies/sampler_exploration/README.md)
+- [Earlier demonstration notebooks](#clean-lrom-demonstration)
+
+## Clean LROM Demonstration
 
 This folder contains a cleaned-up notebook series for the learned reduced-operator model (LROM) experiments.
 

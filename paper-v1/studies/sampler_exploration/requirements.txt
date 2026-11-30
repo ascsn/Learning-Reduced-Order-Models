@@ -1,0 +1,7 @@
+jax
+numpy
+scipy
+pandas
+matplotlib
+pocomc==1.2.6
+blackjax==1.5
